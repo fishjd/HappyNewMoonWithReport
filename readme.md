@@ -35,7 +35,7 @@ System.out.println(wasm.exports().HelloWorld());
 
 ## Building and testing
 
-JDK 25 is required to build and run this project. The Gradle wrapper downloads Gradle 9.1.0.
+JDK 25 is required to build and run this project. The Gradle wrapper downloads Gradle 9.9.3.
 
 On Windows, run these commands from the project root:
 
