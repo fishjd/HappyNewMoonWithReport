@@ -45,7 +45,7 @@ On Windows, run these commands from the project root:
 ```
 
 On macOS or Linux, use `./gradlew build` and `./gradlew test` instead. The test task runs
-both JUnit 5 and Spock tests on the JUnit Platform.
+both JUnit 6 and Spock tests on the JUnit Platform.
 
 ## Goals
 
