@@ -42,9 +42,10 @@ dependencies {
     /*
      * AssertJ
      * 2022-07-05  I tried 3.23.1 and had problems.
+     * 2026-12-19  Updated to 4.0.0-M1. No problems.
      */
 	// https://mvnrepository.com/artifact/org.assertj/assertj-core
-	testImplementation group: 'org.assertj', name: 'assertj-core', version: '3.9.0'
+	testImplementation group: 'org.assertj', name: 'assertj-core', version: '4.0.0-M1'
 
 
 	/*
