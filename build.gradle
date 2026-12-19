@@ -36,10 +36,6 @@ dependencies {
 	 */
 	// https://mvnrepository.com/artifact/org.junit.jupiter/junit-jupiter
 	testImplementation group: 'org.junit.jupiter', name: 'junit-jupiter', version: '5.13.4'
-	// https://mvnrepository.com/artifact/junit/junit
-	testImplementation group: 'junit', name: 'junit', version: '4.13.2'
-	// https://mvnrepository.com/artifact/org.junit.vintage/junit-vintage-engine
-	testRuntimeOnly group: 'org.junit.vintage', name: 'junit-vintage-engine', version: '5.13.4'
 	// https://mvnrepository.com/artifact/org.junit.platform/junit-platform-launcher
 	testRuntimeOnly group: 'org.junit.platform', name: 'junit-platform-launcher', version: '1.13.4'
 
