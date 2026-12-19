@@ -33,6 +33,20 @@ Wasm wasm = new Wasm("HelloWorld.wasm");
 System.out.println(wasm.exports().HelloWorld());
 ```
 
+## Building and testing
+
+JDK 25 is required to build and run this project. The Gradle wrapper downloads Gradle 9.9.3.
+
+On Windows, run these commands from the project root:
+
+```powershell
+.\gradlew.bat build
+.\gradlew.bat test
+```
+
+On macOS or Linux, use `./gradlew build` and `./gradlew test` instead. The test task runs
+both JUnit 6 and Spock tests on the JUnit Platform.
+
 ## Goals
 
 1. An interpreter of *.wasm files in the Java Language

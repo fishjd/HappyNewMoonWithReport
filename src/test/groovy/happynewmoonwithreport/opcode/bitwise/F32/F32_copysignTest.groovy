@@ -117,7 +117,7 @@ class F32_copysignTest extends Specification {
 	 * @param expected The expected value.  What the opcode should return.
 	 * @return None.
 	 */
-	def "Execute F32 copysign  #count | #val1_s  || # expected "(Integer count, String val1, String val2, String expected) {
+    def "Execute F32 copysign #count: #val1, #val2 -> #expected"(Integer count, String val1, String val2, String expected) {
 
 		setup: " push one value on stack."
 
