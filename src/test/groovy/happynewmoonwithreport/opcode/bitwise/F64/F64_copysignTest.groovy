@@ -85,8 +85,8 @@ class F64_copysignTest extends Specification {
  * @param expected The expected value.  What the opcode should return.
  * @return None.
  */
-	def "Execute F64 copysign  #count | #val1_s  || # expected "(Integer count, String val1, String val2, String expected) {
-		setup: " push one value on stack."
+    def "Execute F64 copysign #count: #val1, #val2 -> #expected "(Integer count, String val1, String val2, String expected) {
+        setup: " push one value on stack."
 
 		WasmInstanceInterface instance = new WasmInstanceStub();
 		instance.stack().push(F64.valueOf(val1));
