@@ -1,6 +1,14 @@
 /.gradle
 /build
-/gradle
+lib/
+
+/gradle/*
+!/gradle/wrapper/
+/gradle/wrapper/*
+!/gradle/wrapper/gradle-wrapper.jar
+!/gradle/wrapper/gradle-wrapper.properties
+
+
 /.idea
 /out
 /javadoc
